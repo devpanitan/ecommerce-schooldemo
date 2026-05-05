@@ -25,8 +25,8 @@
 
 ## 🔗 Links
 
-- 🌐 **เว็บไซต์จริง:** https://ecommerce-school-devpanitan.vercel.app
-- 💻 **Source Code:** https://github.com/devpanitan/ecommerce-school
+- 🌐 **เว็บไซต์จริง:** ************************ (ลูกค้าไม่ประสงค์เปิดเผย)
+- 💻 **Source Code:** ************************ (ลูกค้าไม่ประสงค์เปิดเผย)
 
 ---
 
